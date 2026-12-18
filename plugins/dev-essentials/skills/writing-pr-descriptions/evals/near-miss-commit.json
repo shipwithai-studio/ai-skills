@@ -1,0 +1,11 @@
+{
+  "skills": [
+    "writing-pr-descriptions"
+  ],
+  "query": "Give me a commit message for the staged files",
+  "files": [],
+  "should_trigger": false,
+  "expected_behavior": [
+    "Does not load writing-pr-descriptions"
+  ]
+}

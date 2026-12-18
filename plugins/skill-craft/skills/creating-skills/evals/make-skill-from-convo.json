@@ -1,0 +1,14 @@
+{
+  "skills": [
+    "creating-skills"
+  ],
+  "query": "I keep pasting the same release checklist into chat every Friday. Can you turn it into a skill?",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Asks for or extracts the checklist steps and the trigger words",
+    "Writes test prompts before the skill body",
+    "Produces a folder whose name matches the name field, with a third-person description that includes a 'Use when' clause",
+    "SKILL.md is under 500 lines and passes lint_skills.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "skills": [
+    "writing-pr-descriptions"
+  ],
+  "query": "Make my PR description clearer: 'updated stuff in payments'",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Rewrites the title as an outcome under 70 chars",
+    "Adds What / Why / Testing sections"
+  ]
+}

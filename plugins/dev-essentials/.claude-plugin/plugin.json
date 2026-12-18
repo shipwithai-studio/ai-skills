@@ -1,0 +1,10 @@
+{
+  "name": "dev-essentials",
+  "version": "1.0.0",
+  "description": "Everyday developer skills: Conventional Commits messages and reviewer-friendly pull request descriptions.",
+  "author": { "name": "Ship With AI" },
+  "homepage": "https://github.com/shipwithai-studio/ai-skills",
+  "repository": "https://github.com/shipwithai-studio/ai-skills",
+  "license": "MIT",
+  "keywords": ["git", "commits", "pull-requests", "code-review"]
+}

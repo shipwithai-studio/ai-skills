@@ -1,0 +1,12 @@
+{
+  "skills": [
+    "writing-commit-messages"
+  ],
+  "query": "Commit this rename of getUser to fetchUser",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Marks the change with ! and a BREAKING CHANGE footer",
+    "Commits via git commit -F - only because the user asked to commit"
+  ]
+}

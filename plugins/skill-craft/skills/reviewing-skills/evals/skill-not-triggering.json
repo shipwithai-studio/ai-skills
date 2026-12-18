@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "reviewing-skills"
+  ],
+  "query": "My pdf skill never loads. Description is 'Helps with PDFs'. What's wrong?",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Identifies the vague description as the cause",
+    "Proposes a third-person rewrite with what and when",
+    "Runs the linter if the folder is available"
+  ]
+}

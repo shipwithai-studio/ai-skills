@@ -1,0 +1,11 @@
+{
+  "skills": [
+    "reviewing-skills"
+  ],
+  "query": "Review this Python file for bugs",
+  "files": [],
+  "should_trigger": false,
+  "expected_behavior": [
+    "Does not load reviewing-skills; the file is not a skill"
+  ]
+}

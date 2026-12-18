@@ -1,0 +1,10 @@
+{
+  "name": "skill-craft",
+  "version": "1.0.0",
+  "description": "Skills for writing, reviewing and security-checking Agent Skills.",
+  "author": { "name": "Ship With AI" },
+  "homepage": "https://github.com/shipwithai-studio/ai-skills",
+  "repository": "https://github.com/shipwithai-studio/ai-skills",
+  "license": "MIT",
+  "keywords": ["skills", "agent-skills", "skill-authoring", "security"]
+}

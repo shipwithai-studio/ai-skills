@@ -1,0 +1,11 @@
+{
+  "skills": [
+    "vetting-third-party-skills"
+  ],
+  "query": "Help me write a new skill for formatting SQL",
+  "files": [],
+  "should_trigger": false,
+  "expected_behavior": [
+    "Does not load vetting-third-party-skills; the user is authoring, not installing"
+  ]
+}

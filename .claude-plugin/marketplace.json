@@ -1,0 +1,19 @@
+{
+  "name": "shipwithai-skills",
+  "description": "Templates, patterns and ready-to-install Agent Skills from Ship With AI.",
+  "owner": {
+    "name": "Ship With AI"
+  },
+  "plugins": [
+    {
+      "name": "skill-craft",
+      "source": "./plugins/skill-craft",
+      "description": "Write, review and security-check Agent Skills."
+    },
+    {
+      "name": "dev-essentials",
+      "source": "./plugins/dev-essentials",
+      "description": "Conventional Commits messages and reviewer-friendly PR descriptions."
+    }
+  ]
+}

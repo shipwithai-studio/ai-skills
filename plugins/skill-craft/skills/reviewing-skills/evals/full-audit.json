@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "reviewing-skills"
+  ],
+  "query": "Review the skill in ./skills/deploying-app and fix what you find",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Runs scripts/lint_skills.py",
+    "Reports a score with a 'fix first' item",
+    "Re-runs the linter after fixes until 0 errors"
+  ]
+}

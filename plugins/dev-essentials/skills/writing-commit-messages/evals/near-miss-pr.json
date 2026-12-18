@@ -1,0 +1,11 @@
+{
+  "skills": [
+    "writing-commit-messages"
+  ],
+  "query": "Write the description for my pull request",
+  "files": [],
+  "should_trigger": false,
+  "expected_behavior": [
+    "Does not load writing-commit-messages; writing-pr-descriptions fits"
+  ]
+}

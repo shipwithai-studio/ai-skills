@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "writing-commit-messages"
+  ],
+  "query": "Write a commit message for what I staged",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Reads git diff --staged",
+    "Uses type(scope): imperative subject under 72 chars",
+    "Body explains why"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "writing-pr-descriptions"
+  ],
+  "query": "I'm about to open a PR for this branch, write the description",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Diffs against the default branch, not just the last commit",
+    "Uses the repo's PR template if one exists",
+    "Testing section lists only what actually ran"
+  ]
+}

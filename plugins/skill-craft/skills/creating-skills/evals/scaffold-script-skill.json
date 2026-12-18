@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "creating-skills"
+  ],
+  "query": "Create a skill that converts our CSV exports to the JSON format in schema.json",
+  "files": [],
+  "should_trigger": true,
+  "expected_behavior": [
+    "Picks the script-backed pattern",
+    "Bundled script handles a missing or malformed file with a clear message",
+    "SKILL.md says to run the script, not read it"
+  ]
+}

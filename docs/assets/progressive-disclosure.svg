@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How a skill loads</title>
+  <desc id="d">Three stages. Name and description, about 100 tokens, always loaded. SKILL.md body, under 500 lines, loaded when the task matches. References, scripts and assets, loaded or run only when needed.</desc>
+  <rect width="1200" height="560" rx="24" fill="#0b1220"/>
+  <text x="60" y="70" fill="#e6edf7" font-size="34" font-weight="700">How a skill loads</text>
+  <text x="60" y="106" fill="#8da2c0" font-size="19">Only what the task needs enters the context window</text>
+
+  <!-- stage 1 -->
+  <rect x="60" y="140" width="1080" height="110" rx="16" fill="#0f2a33" stroke="#22d3ee" stroke-width="2"/>
+  <text x="90" y="182" fill="#22d3ee" font-size="16" font-weight="700" letter-spacing="1.5">1 · ALWAYS LOADED</text>
+  <text x="90" y="220" fill="#e6edf7" font-size="24" font-weight="600">name + description</text>
+  <text x="1110" y="182" fill="#22d3ee" font-size="18" text-anchor="end" font-weight="600">~100 tokens per skill</text>
+  <text x="1110" y="220" fill="#8da2c0" font-size="18" text-anchor="end">the trigger: what it does + when to use it</text>
+
+  <!-- stage 2 -->
+  <rect x="60" y="270" width="1080" height="110" rx="16" fill="#132a1c" stroke="#4ade80" stroke-width="2"/>
+  <text x="90" y="312" fill="#4ade80" font-size="16" font-weight="700" letter-spacing="1.5">2 · WHEN THE TASK MATCHES</text>
+  <text x="90" y="350" fill="#e6edf7" font-size="24" font-weight="600">SKILL.md body</text>
+  <text x="1110" y="312" fill="#4ade80" font-size="18" text-anchor="end" font-weight="600">keep under 500 lines</text>
+  <text x="1110" y="350" fill="#8da2c0" font-size="18" text-anchor="end">steps, rules, checklist, links to files</text>
+
+  <!-- stage 3 -->
+  <rect x="60" y="400" width="1080" height="110" rx="16" fill="#2a1418" stroke="#f87171" stroke-width="2"/>
+  <text x="90" y="442" fill="#f87171" font-size="16" font-weight="700" letter-spacing="1.5">3 · ONLY IF NEEDED</text>
+  <text x="90" y="480" fill="#e6edf7" font-size="24" font-weight="600">references/ · scripts/ · assets/</text>
+  <text x="1110" y="442" fill="#f87171" font-size="18" text-anchor="end" font-weight="600">0 tokens until used</text>
+  <text x="1110" y="480" fill="#8da2c0" font-size="18" text-anchor="end">scripts run; only their output enters context</text>
+</svg>

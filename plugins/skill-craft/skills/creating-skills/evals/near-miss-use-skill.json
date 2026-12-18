@@ -1,0 +1,11 @@
+{
+  "skills": [
+    "creating-skills"
+  ],
+  "query": "Use my existing commit message skill on these staged changes",
+  "files": [],
+  "should_trigger": false,
+  "expected_behavior": [
+    "Does not load creating-skills; the task is using a skill, not writing one"
+  ]
+}
